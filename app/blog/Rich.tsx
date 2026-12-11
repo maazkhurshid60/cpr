@@ -19,7 +19,7 @@ export function Rich({ text }: { text: string }) {
         href.startsWith("/") ? (
           <Link key={k++} href={href} className={cls}>{label}</Link>
         ) : (
-          <a key={k++} href={href} className={cls} {...(href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})}>
+          <a key={k++} href={href} className={cls} {...(href.startsWith("http") ? { target: "_blank", rel: "nofollow noopener noreferrer" } : {})}>
             {label}
           </a>
         ),

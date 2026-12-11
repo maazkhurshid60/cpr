@@ -34,6 +34,541 @@ const AHA_BLS = "https://cpr.heart.org/en/cpr-courses-and-kits/healthcare-profes
 
 export const POSTS: Post[] = [
   {
+    "slug": "cpr-for-childcare-providers-california",
+    "title": "CPR and First Aid for Childcare Providers in California",
+    "seoTitle": "CPR for Childcare Providers in California | DRZ",
+    "description": "CPR for childcare providers in California: who needs pediatric first aid and CPR, which cards count, 2-year renewal and the October 2027 change.",
+    "excerpt": "Who needs pediatric CPR and first aid in California childcare, which cards count, the 2026 anaphylaxis rule and the October 2027 change for all staff.",
+    "category": "Childcare & Schools",
+    "date": "2026-12-11",
+    "image": "/images/childcare.webp",
+    "imageAlt": "A childcare teacher reading a book to preschool children in a classroom",
+    "readMinutes": 8,
+    "body": [
+      {
+        "type": "note",
+        "text": "DRZ Emergency Response Training teaches American Heart Association (AHA) courses, including Pediatric First Aid CPR AED. This is general information, not legal or licensing advice. Rules checked December 11, 2026."
+      },
+      {
+        "type": "p",
+        "text": "CPR for childcare providers in California means current pediatric CPR and pediatric first aid cards, renewed every two years. Licensed centers and family child care homes must meet this rule, and it expands to far more staff on October 1, 2027."
+      },
+      {
+        "type": "summary",
+        "items": [
+          "**What you need:** Pediatric first aid and pediatric CPR, with anaphylaxis covered",
+          "**Who needs it now:** At least one director or teacher per center, and family child care home licensees who provide care",
+          "**Coming October 1, 2027:** All staff who provide care in licensed facilities",
+          "**Renewal:** Every 2 years, with no lapse"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "CPR for childcare providers: who needs it"
+      },
+      {
+        "type": "p",
+        "text": "The answer depends on the date. A 2026 law widened the rule, and a second law pushed that wider rule back to October 2027."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Setting",
+          "Until September 30, 2027",
+          "From October 1, 2027"
+        ],
+        "rows": [
+          [
+            "Child care center",
+            "At least one director or teacher",
+            "All staff who provide care"
+          ],
+          [
+            "Family child care home",
+            "Licensees who provide care",
+            "Licensees and all staff who provide care"
+          ],
+          [
+            "Substitute adults in family child care homes",
+            "Not named in the interim training rule",
+            "Required"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The Department of Social Services explains the dates in [Provider Information Notice 26-11-CCP](https://cdss.ca.gov/Portals/9/CCLD/PINs/2026/CCP/PIN%2026-11-CCP.pdf). Staff covered by the new rule need their training by October 1, 2027."
+      },
+      {
+        "type": "p",
+        "text": "There is also a daily coverage rule. At least one staff member with current pediatric CPR and first aid cards must be present whenever children are at the facility, and must be with them on offsite activities."
+      },
+      {
+        "type": "p",
+        "text": "That rule appears in [Health and Safety Code section 1596.866](https://law.justia.com/codes/california/code-hsc/division-2/chapter-3-4/article-2/section-1596-866/) and, for centers, in [Title 22 section 101216](https://www.law.cornell.edu/regulations/california/22-CCR-101216). Plan your schedule around breaks, sick days and field trips, not only a normal day."
+      },
+      {
+        "type": "h2",
+        "text": "California childcare licensing requirements for health training"
+      },
+      {
+        "type": "p",
+        "text": "CPR and first aid are part of a larger package. State law calls for at least 15 hours of health and safety training."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Training",
+          "How often",
+          "Accepted source"
+        ],
+        "rows": [
+          [
+            "Pediatric first aid",
+            "Every 2 years",
+            "See the card rules below"
+          ],
+          [
+            "Pediatric CPR",
+            "Every 2 years",
+            "See the card rules below"
+          ],
+          [
+            "Preventive health practices",
+            "Once",
+            "EMS Authority (EMSA) approved program or accredited college"
+          ],
+          [
+            "Childhood nutrition, 1 hour",
+            "Applies to licenses issued on or after January 1, 2016",
+            "Part of the health and safety training"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Preventive health practices covers infectious disease, childhood injury prevention and, for newer licenses, lead exposure. A pediatric CPR and first aid class does not replace it."
+      },
+      {
+        "type": "p",
+        "text": "From October 1, 2027, covered staff must also complete 12 hours of continuing education each year. This is separate from your CPR and first aid renewal."
+      },
+      {
+        "type": "h2",
+        "text": "Which pediatric CPR and first aid cards count"
+      },
+      {
+        "type": "p",
+        "text": "State law names three sources for course completion cards: the American Red Cross, the American Heart Association and programs approved by EMSA. Courses offered or approved by an accredited college or university also count."
+      },
+      {
+        "type": "p",
+        "text": "One detail needs care. A state regulation, [Title 22 section 100016](https://www.law.cornell.edu/regulations/california/22-CCR-100016), lists the AHA for pediatric CPR but not for pediatric first aid."
+      },
+      {
+        "type": "p",
+        "text": "The statute, section 1596.866, names the AHA for both. Because the two texts differ, confirm with your licensing office before you book, especially if you are applying for a new license."
+      },
+      {
+        "type": "p",
+        "text": "Hours can differ too. [EMSA](https://emsa.ca.gov/Childcare_Provider/) describes its child care renewal training as 4 hours of pediatric first aid plus 4 hours of pediatric CPR, while other accepted courses may run shorter."
+      },
+      {
+        "type": "p",
+        "text": "Format matters as well. The statute bars home study courses, and it names approved online courses only for pediatric first aid and preventive health."
+      },
+      {
+        "type": "p",
+        "text": "Use this checklist before you pay for any class:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "The course says pediatric, and covers both infants and children",
+          "You will practice CPR on manikins and pass a skills test with an instructor",
+          "Both first aid and CPR appear on the card or cards",
+          "Anaphylaxis and epinephrine auto-injectors are covered",
+          "Your licensing office or employer accepts that issuer and format"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "The anaphylaxis rule that started in 2026"
+      },
+      {
+        "type": "p",
+        "text": "Since January 1, 2026, covered providers must get a pediatric first aid or pediatric CPR course that teaches how to prevent and treat anaphylaxis. This includes emergency use of an epinephrine auto-injector."
+      },
+      {
+        "type": "p",
+        "text": "Did you finish your course on or before December 31, 2025 without that topic? You need it at your next renewal."
+      },
+      {
+        "type": "p",
+        "text": "From January 1, 2028, pediatric first aid and CPR courses must include this instruction. The [AHA Heartsaver Pediatric course](https://cpr.heart.org/en/cpr-courses-and-kits/heartsaver/heartsaver-pediatric-training/heartsaver-pediatric-first-aid-cpr-aed-resources) already lists allergic reactions and how to use an epinephrine pen."
+      },
+      {
+        "type": "h2",
+        "text": "What our pediatric course covers"
+      },
+      {
+        "type": "p",
+        "text": "Our [Pediatric First Aid, CPR and AED class](/courses/pediatric-first-aid-cpr-aed) takes about 5 to 7 hours. You practice on manikins, finish a hands-on skills test and receive an AHA card that is valid for two years."
+      },
+      {
+        "type": "p",
+        "text": "Topics include:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Infant and child CPR, and AED use",
+          "Choking relief",
+          "Allergic reactions and asthma",
+          "Bleeding, burns, bites and stings",
+          "Seizures, fever and dehydration",
+          "Preventing childhood injuries"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "You can take it in a classroom, as blended learning or onsite. If you want to avoid questions about online study, choose the full classroom or onsite format."
+      },
+      {
+        "type": "h2",
+        "text": "Pediatric CPR and first aid renewal"
+      },
+      {
+        "type": "p",
+        "text": "Both parts must be renewed every two years and stay current at all times. Book one to two months early so a full class or a sick day does not leave a gap."
+      },
+      {
+        "type": "p",
+        "text": "Take these steps for each staff member:"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Write down the issuer and expiry date on each card.",
+          "Note whether the last course covered anaphylaxis.",
+          "Set a reminder 60 days before expiry.",
+          "Keep a copy of the new card ready for your licensing analyst."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Preventive health practices does not need this two-year renewal. Keep that certificate on file anyway, since it is your proof."
+      },
+      {
+        "type": "h2",
+        "text": "Preparing your whole team for October 2027"
+      },
+      {
+        "type": "p",
+        "text": "October 2027 sounds far away, but a center with many staff cannot train everyone in one week. Spreading sessions across the year keeps classrooms covered."
+      },
+      {
+        "type": "p",
+        "text": "Start with a roster. Mark who has no card, whose card expires before October 2027 and who still needs anaphylaxis training."
+      },
+      {
+        "type": "p",
+        "text": "Then group those people into one or two training dates. Our [onsite group training](/group-training) brings manikins and AED trainers to your center, for up to 18 people per day."
+      },
+      {
+        "type": "p",
+        "text": "Travel within Los Angeles County is included, and a fee may apply outside it. Pricing is per person, and you receive a written quote before you book."
+      },
+      {
+        "type": "h2",
+        "text": "Book your childcare CPR class"
+      },
+      {
+        "type": "p",
+        "text": "CPR for childcare providers is a licensing rule and a practical skill you hope never to use. Check your card dates this week, and confirm your format and issuer before you book."
+      },
+      {
+        "type": "p",
+        "text": "[Reserve a seat in a pediatric class](/schedule#reserve), or ask for a [group quote](/group-training) for your center."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Do nannies and babysitters need this training by law?",
+        "a": "The rules above apply to licensed centers and family child care homes. Families and agencies often set their own requirements for private caregivers, so ask before you book."
+      },
+      {
+        "q": "Does an adult CPR card from my last job count?",
+        "a": "Not for this requirement. Childcare licensing asks for pediatric CPR and pediatric first aid."
+      },
+      {
+        "q": "I took these courses at college. Do they count?",
+        "a": "They can, if an accredited college or university offered or approved them. Keep your certificate, card or certified transcript, and check that your certification is still current."
+      },
+      {
+        "q": "Can parents join the pediatric class?",
+        "a": "Yes. The class suits parents and caregivers as well as childcare staff."
+      },
+      {
+        "q": "What should I bring to class?",
+        "a": "Bring a photo ID and wear clothes you can kneel in. Blended students should also bring the online completion certificate."
+      },
+      {
+        "q": "How do I find out the class price?",
+        "a": "Call (626) 786-3632 for current rates. Groups get discounts, and businesses can request an invoice."
+      }
+    ]
+  },
+  {
+    "slug": "cpr-for-dental-assistants-bls-requirements",
+    "title": "CPR for Dental Assistants: BLS Requirements for Dental Offices",
+    "seoTitle": "CPR for Dental Assistants: BLS Requirements | DRZ",
+    "description": "CPR for dental assistants in California: which BLS card counts, when new hires need it, 2-year renewal and onsite training for dental teams.",
+    "excerpt": "Which BLS card California dental assistants need, the one-year rule for new hires, what the Dental Board accepts, 2-year renewal and onsite team training.",
+    "category": "Nursing & Healthcare",
+    "date": "2026-12-11",
+    "image": "/images/dental-team.webp",
+    "imageAlt": "A dentist and dental assistant treating a patient in a dental office",
+    "readMinutes": 7,
+    "body": [
+      {
+        "type": "note",
+        "text": "DRZ Emergency Response Training teaches American Heart Association (AHA) courses, including BLS. This is general information, not legal or licensing advice."
+      },
+      {
+        "type": "p",
+        "text": "CPR for dental assistants in California means Basic Life Support (BLS) with an in-person skills test. Unlicensed assistants, registered dental assistants (RDAs) and the offices that employ them each have duties to meet."
+      },
+      {
+        "type": "summary",
+        "items": [
+          "**Course to take:** BLS, such as the AHA BLS Provider course",
+          "**Hands-on:** Required for license renewal. Online-only courses do not count.",
+          "**Renewal:** Every 2 years",
+          "**Office duty:** Employers must make sure unlicensed assistants keep BLS current"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "CPR for dental assistants: what California requires"
+      },
+      {
+        "type": "p",
+        "text": "The rule depends on your role. Find yours below."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Role",
+          "BLS requirement",
+          "When"
+        ],
+        "rows": [
+          [
+            "Unlicensed dental assistant",
+            "Current BLS certification",
+            "Evidence due within one year of first employment, then kept current"
+          ],
+          [
+            "RDA and RDA in Extended Functions",
+            "BLS course for license renewal",
+            "Each 2-year renewal period"
+          ],
+          [
+            "Dental Sedation Assistant and Orthodontic Assistant permit holders",
+            "BLS course for permit renewal",
+            "Each 2-year renewal period"
+          ],
+          [
+            "Staff directly caring for moderate sedation patients",
+            "Current basic cardiac life support (CPR) certification",
+            "Renewed every 2 years"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For unlicensed assistants, [Business and Professions Code section 1750](https://california.public.law/codes/business_and_professions_code_section_1750) splits the duty. The assistant keeps the certification current, and the employer makes sure that happens."
+      },
+      {
+        "type": "p",
+        "text": "One year is the outer limit in state law, and your office can ask for a card sooner. You also need current BLS before you take a board-approved coronal polishing course."
+      },
+      {
+        "type": "p",
+        "text": "Sedation raises the stakes for the dentist. Under [section 1682](https://california.public.law/codes/business_and_professions_code_section_1682), it is unprofessional conduct to use uncertified staff in the direct care of moderate sedation patients."
+      },
+      {
+        "type": "h2",
+        "text": "Which BLS courses count"
+      },
+      {
+        "type": "p",
+        "text": "The [Dental Board of California](https://www.dbc.ca.gov/licensees/assistant_continuing_education.shtml) accepts BLS from the American Heart Association or the American Red Cross. It also accepts courses approved by the American Safety and Health Institute, ADA CERP or AGD PACE."
+      },
+      {
+        "type": "p",
+        "text": "The provider name is only half the test. Under [16 CCR 1016](https://www.law.cornell.edu/regulations/california/16-CCR-1016), the course must include a live, in-person skills practice session, a skills test and a written exam."
+      },
+      {
+        "type": "p",
+        "text": "It must also cover these skills:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Adult and pediatric CPR, including two-rescuer scenarios",
+          "Choking relief for adults, children and infants",
+          "Using an automated external defibrillator (AED) with CPR"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Blended learning can meet the hands-on rule because it ends with an in-person session. With the AHA option, you finish HeartCode BLS online and then complete your skills with an instructor."
+      },
+      {
+        "type": "p",
+        "text": "Not sure why a general CPR class may fall short? Our guide to [BLS vs Heartsaver](/blog/cpr-for-nurses-aha-bls-vs-heartsaver) explains the difference."
+      },
+      {
+        "type": "p",
+        "text": "If you also hold Dental Assisting National Board (DANB) certification, check its list of [accepted CPR providers](https://danb.org/certification/cpr-providers). DANB requires a hands-on exam too."
+      },
+      {
+        "type": "h2",
+        "text": "What dental offices must track for compliance"
+      },
+      {
+        "type": "p",
+        "text": "A missed expiry date is easy to avoid with one shared list. Keep these details for every team member:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Track this",
+          "Why it matters"
+        ],
+        "rows": [
+          [
+            "Hire date",
+            "Starts the one-year clock for unlicensed assistants"
+          ],
+          [
+            "Role and permits",
+            "Decides which rule applies"
+          ],
+          [
+            "Course name and issuer",
+            "Shows the course is one the Board accepts"
+          ],
+          [
+            "Card expiry date",
+            "Prevents a lapse"
+          ],
+          [
+            "Copy of the card",
+            "Gives you proof on file"
+          ],
+          [
+            "Sedation duties",
+            "Flags who must be certified before assisting"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Employers must keep evidence that an unlicensed assistant meets certification requirements for as long as they work there. Licensees have their own duty to keep continuing education certificates for three renewal periods."
+      },
+      {
+        "type": "p",
+        "text": "Set a reminder 60 days before each expiry date. That leaves room to find a class date without pulling people off a full schedule."
+      },
+      {
+        "type": "h2",
+        "text": "Dental assistant BLS renewal every 2 years"
+      },
+      {
+        "type": "p",
+        "text": "An AHA BLS Provider card is valid for two years. Book your renewal one to two months before it expires."
+      },
+      {
+        "type": "p",
+        "text": "Watch two dates, because your BLS card and your dental license may not expire in the same month. Your renewal course must fall within the license period, and your certification should stay current."
+      },
+      {
+        "type": "p",
+        "text": "BLS can count for up to four continuing education units toward the 25 units that RDAs need. Check what your certificate shows and confirm unit questions with the Board."
+      },
+      {
+        "type": "h2",
+        "text": "Onsite BLS training for dental teams"
+      },
+      {
+        "type": "p",
+        "text": "Onsite training puts your whole team on one date, in your own space. It also gives everyone the same expiry month, which makes tracking far simpler."
+      },
+      {
+        "type": "p",
+        "text": "Our [onsite group training](/group-training) works like this:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "We bring the manikins, AED trainers and supplies",
+          "Up to 18 people can train in a day",
+          "Travel within Los Angeles County is included, and a fee may apply outside it",
+          "Pricing is per person, and you get a written quote before booking"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The [BLS Provider course](/courses/bls) takes about 3 to 4 hours. It covers high-quality CPR, AED use, bag-mask ventilation and team response."
+      },
+      {
+        "type": "p",
+        "text": "Before class day, settle a few office basics. Decide who calls 911, who gets the AED and oxygen, and how you will reach a patient in the chair."
+      },
+      {
+        "type": "h2",
+        "text": "Get your dental team certified"
+      },
+      {
+        "type": "p",
+        "text": "CPR for dental assistants comes down to the right BLS course, real hands-on practice and a date you do not miss. Check your card today, then add its expiry to the office calendar."
+      },
+      {
+        "type": "p",
+        "text": "[Reserve a BLS seat](/schedule#reserve) or call [(626) 786-3632](tel:+16267863632). Dental offices can request a group quote for onsite training."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Do front desk staff in a dental office need BLS?",
+        "a": "The state rules above focus on dental assistants and staff involved in sedation care. For front office roles, follow office policy, and ask whether a Heartsaver CPR AED class is enough."
+      },
+      {
+        "q": "Can an ACLS card replace my BLS card?",
+        "a": "Do not assume it will. The Board's renewal rule names BLS courses, so keep a current BLS card even if you hold advanced training."
+      },
+      {
+        "q": "What if my BLS card has already expired?",
+        "a": "Tell your employer and book a class right away. The rules ask for current certification, so do not count on a grace period."
+      },
+      {
+        "q": "What should I bring to class?",
+        "a": "Bring a photo ID and wear clothes you can kneel in. Blended students should also bring the online completion certificate."
+      },
+      {
+        "q": "Will I get my card the same day?",
+        "a": "We issue the card after class once the roster is processed. We will tell you when to expect it."
+      },
+      {
+        "q": "How do dental assisting students meet the requirement?",
+        "a": "Start with your program handbook. Schools can set their own deadlines and accepted providers, which may be stricter than the state rule."
+      }
+    ]
+  },
+  {
     slug: "cpr-for-nursing-students-bls-before-clinicals",
     title: "CPR for Nursing Students: What Your Program Requires Before Clinicals",
     seoTitle: "CPR for Nursing Students: What Your Program Requires | DRZ",
